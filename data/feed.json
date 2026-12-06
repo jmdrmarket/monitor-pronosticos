@@ -1,5 +1,222 @@
 [
  {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:7472925",
+  "url": "https://polymarket.com/event/netanyahu-out-before-2027",
+  "titulo": "¿Deja Netanyahu el cargo antes del 13 de diciembre de 2026?: 62% a 71% (+9 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:2423671",
+  "url": "https://polymarket.com/event/will-lula-announce-nomination-of-a-supreme-court-minister-byptptpt-20260602182854659",
+  "titulo": "¿Anunciará Lula la designación de un ministro del Supremo Tribunal Federal antes del...?: 31 de diciembre: 34% a 23% (−10 pp en 24 h)",
+  "desc": "Polymarket. Tema: Elecciones en América Latina, Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:3520468",
+  "url": "https://polymarket.com/event/or-06-house-margin-of-victory-2026",
+  "titulo": "Elección a la Cámara de Representantes en el distrito 6 de Oregón: margen de victoria: Demócrata, por 20 a 25 puntos: 34% a 42% (+8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:4713962",
+  "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+  "titulo": "¿Acción militar rusa contra un país de la UE antes del 31 de diciembre de 2026?: 38% a 51% (+13 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5203096",
+  "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
+  "titulo": "¿Acción militar rusa contra un país de la UE antes del 31 de diciembre de 2027?: 54% a 68% (+14 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:4824666",
+  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
+  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Juntos: 91% a 26% (−65 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:4824672",
+  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
+  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Ra'am: 36% a 28% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5151637",
+  "url": "https://polymarket.com/event/next-israeli-minister-of-defense",
+  "titulo": "¿Quién será el próximo ministro de Defensa de Israel?: Ningún ministro nuevo antes del 28 de febrero: 14% a 7% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5151671",
+  "url": "https://polymarket.com/event/next-israeli-minister-of-finance",
+  "titulo": "Next Israeli Minister of Finance?: No Next Minister by Feb 28: 14% a 8% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5151815",
+  "url": "https://polymarket.com/event/next-israeli-minister-of-interior",
+  "titulo": "Next Israeli Minister of Interior?: No Next Minister by Feb 28: 26% a 18% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5464376",
+  "url": "https://polymarket.com/event/state-of-mexico-congress-election-winner",
+  "titulo": "State of Mexico Congress Election Winner: Morena: 93% a 86% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Elecciones en América Latina, Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6404540",
+  "url": "https://polymarket.com/event/next-israeli-government-coalition",
+  "titulo": "Which coalition will form the next Israeli government?: No government formed: 21% a 11% (−9 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6658565",
+  "url": "https://polymarket.com/event/buttigiegs-democratic-nomination-odds-hit-by-december-31",
+  "titulo": "Buttigieg's Democratic nomination odds hit __ by December 31?: ↑ 8%: 11% a 3% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6658577",
+  "url": "https://polymarket.com/event/newsoms-democratic-nomination-odds-hit-by-december-31",
+  "titulo": "Newsom's Democratic nomination odds hit __ by December 31?: ↓ 10%: 24% a 40% (+17 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6992354",
+  "url": "https://polymarket.com/event/where-will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place",
+  "titulo": "Where will the next Russia-Ukraine senior diplomatic meeting take place?: UAE: 61% a 50% (−10 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6992421",
+  "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt",
+  "titulo": "Russia x Ukraine prisoner exchange by...?: December 31: 85% a 79% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:7183273",
+  "url": "https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119",
+  "titulo": "EU country blames Russia for new sabotage attack by...?: December 31, 2026: 60% a 70% (+9 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:7488574",
+  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "titulo": "US-Iran effective ceasefire continues through...?: December 15, 2026: 34% a 48% (+14 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5458444",
+  "url": "https://polymarket.com/event/iran-coup-attempt-by-june-30",
+  "titulo": "Iran coup attempt by...?: December 31, 2027: 16% a 38% (+22 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6026026",
+  "url": "https://polymarket.com/event/will-russia-capture-novyi-donbas-byptptpt-20260724163321934",
+  "titulo": "Will Russia capture Novyi Donbas by...?: December 31: 37% a 28% (−9 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:5375148",
+  "url": "https://polymarket.com/event/iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
+  "titulo": "¿Acuerdo entre Irán y Omán para administrar Ormuz antes del 31 de diciembre?: 5% a 10% (+5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:6424795",
+  "url": "https://polymarket.com/event/israel-military-action-against-syria-byptptpt-21",
+  "titulo": "¿Ataque aéreo o con misiles de Israel en territorio sirio antes del...?: 31 de diciembre: 78% a 86% (+8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "polymarket:4096507",
+  "url": "https://polymarket.com/event/will-russia-enter-oleksiievo-druzhkivka-again-byptptpt",
+  "titulo": "¿Vuelve a entrar Rusia en Oleksiievo-Druzhkivka, según el mapa del ISW, antes del...?: 31 de diciembre: 36% a 30% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KXTAIWANLVL4-28JAN01",
+  "url": "https://kalshi.com/markets/kxtaiwanlvl4",
+  "titulo": "¿Emitirá EE. UU. una alerta de viaje de nivel 4 («no viajar») para Taiwán?: Antes del 1 de enero de 2028: 18% a 10% (−8 pp en 24 h)",
+  "desc": "Kalshi. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KXTAIWANLVL4-30JAN01",
+  "url": "https://kalshi.com/markets/kxtaiwanlvl4",
+  "titulo": "¿Emitirá EE. UU. una alerta de viaje de nivel 4 («no viajar») para Taiwán?: Antes del 1 de enero de 2030: 46% a 40% (−5 pp en 24 h)",
+  "desc": "Kalshi. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KXTRUMPPARDONS-29JAN21-EMUS",
+  "url": "https://kalshi.com/markets/kxtrumppardons",
+  "titulo": "¿A quién indultará Trump?: Elon Musk: 62% a 55% (−6 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KXDNC28HOST-28-DEN",
+  "url": "https://kalshi.com/markets/kxdnc28host",
+  "titulo": "Which city will host the 2028 Democratic national convention?: Denver: 37% a 46% (+9 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KX2028RRUN-28-VRAM",
+  "url": "https://kalshi.com/markets/kx2028rrun",
+  "titulo": "Who will run for the 2028 Republican presidential nomination?: Vivek Ramaswamy: 12% a 18% (+5 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "kalshi:KX2028DRUN-28-AOC",
+  "url": "https://kalshi.com/markets/kx2028drun",
+  "titulo": "¿Quién se postulará a la candidatura presidencial demócrata de 2028?: Alexandria Ocasio-Cortez: 57% a 64% (+6 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "manifold:ENQQ9pzIgE",
+  "url": "https://manifold.markets/JessicaEvans/will-trump-incarcerate-or-instituti",
+  "titulo": "Will Trump incarcerate or institutionalize trans people just for being trans?: 46% a 39% (−7 pp en 24 h)",
+  "desc": "Manifold. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-06T06:21:55Z",
+  "clave": "manifold:ZPAtYBYScwMglMD1MUYg",
+  "url": "https://manifold.markets/Siebe/if-trump-is-elected-will-the-us-sti",
+  "titulo": "If Trump is elected, will the US still be a liberal democracy at the end of his term? (V-DEM): 33% a 39% (+5 pp en 24 h)",
+  "desc": "Manifold. Tema: Estados Unidos."
+ },
+ {
   "ts": "2026-12-05T20:00:06Z",
   "clave": "polymarket:567688",
   "url": "https://polymarket.com/event/netanyahu-out-before-2027",
@@ -830,223 +1047,6 @@
   "clave": "polymarket:2750302",
   "url": "https://polymarket.com/event/next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
   "titulo": "¿Qué líder deja primero el poder antes de 2027?: Netanyahu, primer ministro de Israel: 68% a 82% (+13 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3192167",
-  "url": "https://polymarket.com/event/how-many-israeli-elections-before-government-formed-20260728195012183",
-  "titulo": "How many Israeli elections before government formed?: 1: 76% a 92% (+16 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3192168",
-  "url": "https://polymarket.com/event/how-many-israeli-elections-before-government-formed-20260728195012183",
-  "titulo": "¿Cuántas elecciones habrá en Israel antes de que se forme gobierno?: 2: 20% a 7% (−12 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3488726",
-  "url": "https://polymarket.com/event/in-08-house-margin-of-victory-2026",
-  "titulo": "IN-08 House Election Margin of Victory: Republican 25-30%: 26% a 12% (−13 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3519615",
-  "url": "https://polymarket.com/event/ny-20-house-margin-of-victory-2026",
-  "titulo": "NY-20 House Election Margin of Victory: Democrat 30-35%: 3% a 17% (+14 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3519808",
-  "url": "https://polymarket.com/event/ny-05-house-margin-of-victory-2026",
-  "titulo": "NY-05 House Election Margin of Victory: Democrat 50-55%: 0% a 49% (+49 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3519820",
-  "url": "https://polymarket.com/event/ny-04-house-margin-of-victory-2026",
-  "titulo": "Cámara de Representantes, distrito 4 de Nueva York: margen de victoria: Demócrata, por 15 a 20 puntos: 1% a 35% (+33 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3523855",
-  "url": "https://polymarket.com/event/tx-27-house-margin-of-victory-2026",
-  "titulo": "TX-27 House Election Margin of Victory: Republican 15-20%: 1% a 6% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3553896",
-  "url": "https://polymarket.com/event/who-will-attend-a-round-of-us-iran-peace-talks-by-december-31-20260812153824803",
-  "titulo": "¿Quién participará en una ronda de negociaciones de paz entre EE. UU. e Irán antes del 31 de diciembre?: Ishaq Dar: 4% a 16% (+11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:3890246",
-  "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31",
-  "titulo": "Which countries will join the Mecca Agreement by December 31?: Syria: 5% a 10% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:4824661",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
-  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Likud: 32% a 20% (−12 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:4824662",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
-  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Shas: 16% a 22% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:4824663",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
-  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Judaísmo Unido de la Torá: 50% a 75% (+26 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:4824669",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
-  "titulo": "Which parties will be in the next Israeli government?: The Democrats: 80% a 88% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente, Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:4824672",
-  "url": "https://polymarket.com/event/which-parties-will-be-in-the-next-israeli-government",
-  "titulo": "¿Qué partidos integrarán el próximo gobierno de Israel?: Ra'am: 22% a 26% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151609",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-defense",
-  "titulo": "¿Quién será el próximo ministro de Defensa de Israel?: Avigdor Lieberman: 68% a 75% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151649",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-finance",
-  "titulo": "Next Israeli Minister of Finance?: Naftali Bennett: 39% a 6% (−34 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151671",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-finance",
-  "titulo": "Next Israeli Minister of Finance?: No Next Minister by Feb 28: 18% a 11% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151685",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-foreign-affairs",
-  "titulo": "Next Israeli Minister of Foreign Affairs?: Yair Lapid: 69% a 79% (+10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151726",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-justice",
-  "titulo": "Next Israeli Minister of Justice?: Oded Forer: 71% a 78% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151761",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-national-security",
-  "titulo": "Next Israeli Minister of National Security?: Yair Golan: 59% a 76% (+17 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5151782",
-  "url": "https://polymarket.com/event/next-israeli-minister-of-national-security",
-  "titulo": "¿Quién será el próximo ministro de Seguridad Nacional de Israel?: Ningún ministro nuevo antes del 28 de febrero: 23% a 13% (−10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5336164",
-  "url": "https://polymarket.com/event/fall-elections-three-way-brazil-israel-us-senate-combo",
-  "titulo": "Combinada de las elecciones de fin de año: Brasil, Israel y Senado de EE. UU.: Lula, Eizenkot y demócratas: 78% a 87% (+10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente, Elecciones en América Latina, Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5336170",
-  "url": "https://polymarket.com/event/fall-elections-three-way-brazil-israel-us-senate-combo",
-  "titulo": "Combinada de las elecciones de fin de año: Brasil, Israel y Senado de EE. UU.: Lula, Netanyahu y los demócratas: 16% a 6% (−11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente, Elecciones en América Latina, Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5426105",
-  "url": "https://polymarket.com/event/syrian-troops-enter-yemen-by",
-  "titulo": "Syrian troops enter Yemen by...?: December 31: 12% a 16% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:5790773",
-  "url": "https://polymarket.com/event/which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
-  "titulo": "Which of these people will be impeached first by the end of 2027?: Nobody: 36% a 42% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6027325",
-  "url": "https://polymarket.com/event/spain-general-election-bng-of-seats",
-  "titulo": "Spain General Election: BNG # of seats?: 2: 24% a 39% (+15 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6027326",
-  "url": "https://polymarket.com/event/spain-general-election-bng-of-seats",
-  "titulo": "Spain General Election: BNG # of seats?: 3: 74% a 57% (−17 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6031290",
-  "url": "https://polymarket.com/event/will-katie-zacharia-be-officially-given-a-new-role-in-the-trump-administration-by-december-31-20261016153323657",
-  "titulo": "Will Katie Zacharia be officially given a new role in the Trump administration by December 31?: 5% a 10% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6094934",
-  "url": "https://polymarket.com/event/republican-house-seats-after-the-2026-midterm-elections-lower-brackets",
-  "titulo": "Republican House seats after the 2026 midterm elections? (Lower Brackets): 170-174: 11% a 4% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6094935",
-  "url": "https://polymarket.com/event/republican-house-seats-after-the-2026-midterm-elections-lower-brackets",
-  "titulo": "Republican House seats after the 2026 midterm elections? (Lower Brackets): 175-179: 86% a 94% (+8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-04T07:35:38Z",
-  "clave": "polymarket:6299699",
-  "url": "https://polymarket.com/event/next-israeli-government-formed-by",
-  "titulo": "Next Israeli government formed by...?: December 31, 2026: 68% a 90% (+22 pp en 24 h)",
   "desc": "Polymarket. Tema: Medio Oriente."
  }
 ]
