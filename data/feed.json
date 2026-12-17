@@ -1,5 +1,103 @@
 [
  {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:2682267",
+  "url": "https://polymarket.com/event/will-congress-override-any-veto-in-2026-20260624150337322",
+  "titulo": "¿Anulará el Congreso algún veto presidencial en 2026?: 3% a 80% (+78 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7780692",
+  "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+  "titulo": "¿Anuncia EE. UU. el fin del bloqueo a Irán antes del 30 de junio de 2027?: 52% a 46% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:5790763",
+  "url": "https://polymarket.com/event/which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+  "titulo": "Which of these people will be impeached first by the end of 2027?: Pete Hegseth: 44% a 38% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:6661908",
+  "url": "https://polymarket.com/event/will-trump-veto-a-bill-by-february-1-2027",
+  "titulo": "Will Trump veto a bill by February 1, 2027?: 58% a 100% (+41 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7612195",
+  "url": "https://polymarket.com/event/either-hezbollah-explosives-truck-detainee-released-byptptpt",
+  "titulo": "Either Hezbollah explosives truck detainee released by...?: December 31, 2026: 12% a 6% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7673263",
+  "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-11-december-18-2026",
+  "titulo": "Donald Trump # Truth Social posts December 11 - December 18, 2026?: 20-39: 40% a 26% (−14 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7673265",
+  "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-11-december-18-2026",
+  "titulo": "Donald Trump # Truth Social posts December 11 - December 18, 2026?: 40-59: 44% a 57% (+12 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7741674",
+  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-on-december-18",
+  "titulo": "Democratic 2028 presidential odds on December 18?: 68-70%: 29% a 21% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "polymarket:7675497",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 30 de septiembre de 2027?: 44% a 50% (+5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "kalshi:KXVETOOVERRIDE-29JAN20-27",
+  "url": "https://kalshi.com/markets/kxvetooverride",
+  "titulo": "Will Congress override Trump's veto?: Before Jan 1, 2027: 2% a 86% (+84 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "kalshi:KXVETOOVERRIDE-29JAN20",
+  "url": "https://kalshi.com/markets/kxvetooverride",
+  "titulo": "Will Congress override Trump's veto?: Before Jan 20, 2029: 51% a 91% (+40 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "kalshi:KX2028RRUN-28-VRAM",
+  "url": "https://kalshi.com/markets/kx2028rrun",
+  "titulo": "Who will run for the 2028 Republican presidential nomination?: Vivek Ramaswamy: 10% a 16% (+5 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "kalshi:KX2028DRUN-28-AELS",
+  "url": "https://kalshi.com/markets/kx2028drun",
+  "titulo": "¿Quién se postulará a la candidatura presidencial demócrata de 2028?: Abdul El-Sayed: 16% a 22% (+6 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-17T04:59:22Z",
+  "clave": "manifold:ZmcUoscCf4evhGoqhK0l",
+  "url": "https://manifold.markets/itsTomekK/will-javier-milei-be-reelected-for",
+  "titulo": "¿Será Javier Milei reelegido para un segundo mandato?: 48% a 43% (−5 pp en 24 h)",
+  "desc": "Manifold. Tema: Elecciones en América Latina."
+ },
+ {
   "ts": "2026-12-16T23:50:01Z",
   "clave": "polymarket:2374258",
   "url": "https://polymarket.com/event/will-ukraine-re-enter-uspenivka-by-march-31",
@@ -950,103 +1048,5 @@
   "url": "https://manifold.markets/TotalVerb/will-trump-resign-prior-to-the-end",
   "titulo": "Will Trump resign prior to the end of his term?: 19% a 13% (−6 pp en 24 h)",
   "desc": "Manifold. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-14T07:27:05Z",
-  "clave": "manifold:EO2lU9hnLy",
-  "url": "https://manifold.markets/PoliticalEconomyPK/will-trump-be-impeached-and-removed-tPcQOlNpyS",
-  "titulo": "Will Trump be impeached and removed from office during his second term?: 17% a 23% (+6 pp en 24 h)",
-  "desc": "Manifold. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7479388",
-  "url": "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by",
-  "titulo": "¿Deja Pedro Sánchez la presidencia del Gobierno español antes del 22 de enero de 2027?: 76% a 68% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:2054233",
-  "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
-  "titulo": "Presidencial francesa 2027: ¿quiénes serán candidatos?: François Hollande: 38% a 28% (−11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:2054234",
-  "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
-  "titulo": "Presidencial francesa 2027: ¿quiénes serán candidatos?: Raphaël Glucksmann: 76% a 82% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:3229385",
-  "url": "https://polymarket.com/event/south-carolina-presidential-democratic-primary-winner-20260728190840244",
-  "titulo": "South Carolina Presidential Democratic Primary Winner: Kamala Harris: 19% a 12% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:6658605",
-  "url": "https://polymarket.com/event/rubios-republican-nomination-odds-hit-by-december-31",
-  "titulo": "Rubio's Republican nomination odds hit __ by December 31?: ↑ 25%: 52% a 100% (+48 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:6659502",
-  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
-  "titulo": "Democratic 2028 presidential odds hit __ by December 31?: ↑ 70%: 8% a 2% (−7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:6759847",
-  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-march-31",
-  "titulo": "Democratic 2028 presidential odds hit __ by March 31?: ↑ 70%: 30% a 47% (+18 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7029792",
-  "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027",
-  "titulo": "Which countries will join the Mecca Agreement by December 31, 2027?: Syria: 16% a 22% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7183273",
-  "url": "https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119",
-  "titulo": "EU country blames Russia for new sabotage attack by...?: December 31, 2026: 46% a 52% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7488574",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: December 15, 2026: 82% a 86% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7488575",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: December 31, 2026: 54% a 46% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:7547386",
-  "url": "https://polymarket.com/event/howard-lutnick-publicly-testifies-before-congress-by-december-17",
-  "titulo": "Howard Lutnick publicly testifies before Congress by December 17?: 86% a 93% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-13T12:10:28Z",
-  "clave": "polymarket:3128768",
-  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 31 de diciembre de 2026?: 64% a 38% (−25 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
  }
 ]
