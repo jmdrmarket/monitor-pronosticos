@@ -1,5 +1,26 @@
 [
  {
+  "ts": "2026-12-18T12:10:06Z",
+  "clave": "polymarket:7673265",
+  "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-11-december-18-2026",
+  "titulo": "Donald Trump # Truth Social posts December 11 - December 18, 2026?: 40-59: 64% a 94% (+30 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-18T12:10:06Z",
+  "clave": "polymarket:7741673",
+  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-on-december-18",
+  "titulo": "Democratic 2028 presidential odds on December 18?: 66-68%: 74% a 80% (+6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-18T12:10:06Z",
+  "clave": "kalshi:KX2028RRUN-28-JVAN",
+  "url": "https://kalshi.com/markets/kx2028rrun",
+  "titulo": "¿Quién se presentará a la interna republicana para la presidencial de 2028?: J.D. Vance: 80% a 74% (−6 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
   "ts": "2026-12-18T04:25:28Z",
   "clave": "polymarket:666665",
   "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
@@ -1027,26 +1048,5 @@
   "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
   "titulo": "US-Iran effective ceasefire continues through...?: January 31, 2027: 23% a 28% (+5 pp en 24 h)",
   "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-16T05:40:17Z",
-  "clave": "polymarket:7503886",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: December 22, 2026: 60% a 70% (+10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-16T05:40:17Z",
-  "clave": "polymarket:7745904",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: December 18, 2026: 73% a 84% (+12 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-16T05:40:17Z",
-  "clave": "polymarket:7549986",
-  "url": "https://polymarket.com/event/will-trump-and-xi-hug-at-the-g20",
-  "titulo": "Will Trump and Xi hug at the G20?: 12% a 2% (−10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
  }
 ]
