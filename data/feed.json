@@ -1,5 +1,33 @@
 [
  {
+  "ts": "2026-12-19T16:39:38Z",
+  "clave": "polymarket:5730983",
+  "url": "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by",
+  "titulo": "¿Deja Pedro Sánchez la presidencia del Gobierno español antes del 15 de enero de 2027?: 35% a 42% (+6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Europa."
+ },
+ {
+  "ts": "2026-12-19T16:39:38Z",
+  "clave": "polymarket:6659502",
+  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
+  "titulo": "Democratic 2028 presidential odds hit __ by December 31?: ↑ 70%: 8% a 2% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-19T16:39:38Z",
+  "clave": "kalshi:KX2028DRUN-28-JOSS",
+  "url": "https://kalshi.com/markets/kx2028drun",
+  "titulo": "¿Quién se postulará a la candidatura presidencial demócrata de 2028?: Jon Ossoff: 66% a 62% (−5 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-19T16:39:38Z",
+  "clave": "manifold:FHM6woM4S2h937NtQ36o",
+  "url": "https://manifold.markets/LudwigBald/if-asked-will-the-german-constituti",
+  "titulo": "If asked, will the German Constitutional Court decide to ban the AfD?: 29% a 38% (+9 pp en 24 h)",
+  "desc": "Manifold. Tema: Europa."
+ },
+ {
   "ts": "2026-12-19T11:38:04Z",
   "clave": "polymarket:2747434",
   "url": "https://polymarket.com/event/will-hamaz-disarm-by-december-31",
@@ -1020,33 +1048,5 @@
   "url": "https://polymarket.com/event/will-lula-announce-nomination-of-a-supreme-court-minister-byptptpt-20260602182854659",
   "titulo": "¿Anunciará Lula la designación de un ministro del Supremo Tribunal Federal antes del...?: 31 de diciembre: 5% a 10% (+6 pp en 24 h)",
   "desc": "Polymarket. Tema: Elecciones en América Latina, Estados Unidos."
- },
- {
-  "ts": "2026-12-16T23:50:01Z",
-  "clave": "polymarket:5790773",
-  "url": "https://polymarket.com/event/which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
-  "titulo": "Which of these people will be impeached first by the end of 2027?: Nobody: 28% a 21% (−7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-16T23:50:01Z",
-  "clave": "polymarket:6659502",
-  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-december-31",
-  "titulo": "Democratic 2028 presidential odds hit __ by December 31?: ↑ 70%: 15% a 8% (−7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-16T23:50:01Z",
-  "clave": "polymarket:7299810",
-  "url": "https://polymarket.com/event/will-trump-and-xi-hug-before-2028",
-  "titulo": "Will Trump and Xi hug before 2028?: 20% a 14% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-16T23:50:01Z",
-  "clave": "polymarket:7488575",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: December 31, 2026: 44% a 50% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
  }
 ]
