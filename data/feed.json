@@ -1,5 +1,75 @@
 [
  {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:4714426",
+  "url": "https://polymarket.com/event/eu-country-expels-russian-ambassador-by-december-31",
+  "titulo": "EU country expels Russian ambassador by December 31?: 5% a 11% (+6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:6919042",
+  "url": "https://polymarket.com/event/desantiss-republican-nomination-odds-hit-by-december-31",
+  "titulo": "DeSantis's Republican nomination odds hit __ by December 31?: ↑ 20%: 5% a 13% (+8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:7029779",
+  "url": "https://polymarket.com/event/which-countries-will-join-the-mecca-agreement-by-december-31-2027",
+  "titulo": "Which countries will join the Mecca Agreement by December 31, 2027?: Iran: 22% a 16% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:7403864",
+  "url": "https://polymarket.com/event/russian-missile-or-drone-impact-in-an-eu-country-byptptpt",
+  "titulo": "Russian missile or drone impact in an EU country by...?: December 31, 2026: 12% a 7% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:7734901",
+  "url": "https://polymarket.com/event/which-parties-will-join-the-new-israeli-government-within-60-days-of-its-formation",
+  "titulo": "Which parties will join the new Israeli government within 60 days of its formation?: Ra'am: 38% a 23% (−14 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:3212530",
+  "url": "https://polymarket.com/event/who-will-visit-ukraine-by-december-31-20260729205841876",
+  "titulo": "¿Quién visitará Ucrania antes del 31 de diciembre?: Ursula von der Leyen: 13% a 20% (+7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:7299933",
+  "url": "https://polymarket.com/event/will-russia-re-enter-dobropillia-by",
+  "titulo": "Will Russia re-enter Dobropillia by...?: December 31, 2026: 30% a 15% (−16 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "polymarket:7404275",
+  "url": "https://polymarket.com/event/will-iran-target-the-united-arab-emirates-byptptpt-20261127",
+  "titulo": "Will Iran target the United Arab Emirates by...?: January 31, 2027: 21% a 15% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "kalshi:KXISRCOALSEATS-26NOV06-AL61",
+  "url": "https://kalshi.com/markets/kxisrcoalseats",
+  "titulo": "How many Knesset seats will Israel's next government hold?: At least 61: 14% a 6% (−8 pp en 24 h)",
+  "desc": "Kalshi. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-20T16:58:29Z",
+  "clave": "kalshi:KX2028DRUN-28-JOSS",
+  "url": "https://kalshi.com/markets/kx2028drun",
+  "titulo": "¿Quién se postulará a la candidatura presidencial demócrata de 2028?: Jon Ossoff: 62% a 68% (+6 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
   "ts": "2026-12-20T11:46:04Z",
   "clave": "polymarket:5203112",
   "url": "https://polymarket.com/event/will-russia-invade-another-country-in-2026",
@@ -978,75 +1048,5 @@
   "url": "https://polymarket.com/event/french-presidential-odds-leader-on-december-31",
   "titulo": "French presidential odds leader on December 31?: David Lisnard: 24% a 15% (−9 pp en 24 h)",
   "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7107380",
-  "url": "https://polymarket.com/event/french-presidential-odds-runner-up-on-december-31",
-  "titulo": "French presidential odds runner-up on December 31?: David Lisnard: 76% a 85% (+9 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7107382",
-  "url": "https://polymarket.com/event/french-presidential-odds-runner-up-on-december-31",
-  "titulo": "French presidential odds runner-up on December 31?: Marine Le Pen: 23% a 14% (−9 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7404111",
-  "url": "https://polymarket.com/event/who-will-trump-meet-with-by-december-31-2026",
-  "titulo": "Who will Trump meet with by December 31?: Jensen Huang: 12% a 5% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7404340",
-  "url": "https://polymarket.com/event/will-russia-capture-all-of-dobropillia-by",
-  "titulo": "Will Russia capture all of Dobropillia by...?: June 30, 2027: 23% a 18% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7673267",
-  "url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-11-december-18-2026",
-  "titulo": "Donald Trump # Truth Social posts December 11 - December 18, 2026?: 60-79: 8% a 14% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:3860600",
-  "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
-  "titulo": "¿Anuncia Rusia una nueva movilización forzosa antes del 31 de diciembre?: 2% a 10% (+8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "polymarket:7404275",
-  "url": "https://polymarket.com/event/will-iran-target-the-united-arab-emirates-byptptpt-20261127",
-  "titulo": "Will Iran target the United Arab Emirates by...?: January 31, 2027: 12% a 24% (+11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "kalshi:KXTRUMPRESIGN",
-  "url": "https://kalshi.com/markets/kxtrumpresign",
-  "titulo": "Will Trump resign during his term?: 22% a 28% (+5 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "kalshi:KXUNAMBNOM-28-MLAW",
-  "url": "https://kalshi.com/markets/kxunambnom",
-  "titulo": "Who will Trump nominate as U.S. Ambassador to the United Nations?: Mike Lawler: 36% a 52% (+17 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-17T21:52:20Z",
-  "clave": "kalshi:KXRPRESPRIMARY-28SC-MRUB",
-  "url": "https://kalshi.com/markets/kxrpresprimary",
-  "titulo": "South Carolina Republican presidential primary winner?: Marco Rubio: 22% a 28% (+5 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
  }
 ]
