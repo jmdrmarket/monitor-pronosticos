@@ -1,5 +1,33 @@
 [
  {
+  "ts": "2026-12-26T04:58:33Z",
+  "clave": "polymarket:691635",
+  "url": "https://polymarket.com/event/who-will-trump-pardon-before-2027",
+  "titulo": "¿A quién indultará Trump antes de 2027?: Donald Brodie: 10% a 4% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-26T04:58:33Z",
+  "clave": "polymarket:7720592",
+  "url": "https://polymarket.com/event/cho-jung-tai-out-as-premier-of-taiwan-by",
+  "titulo": "Cho Jung-tai out as Premier of Taiwan by...?: March 31, 2027: 48% a 59% (+12 pp en 24 h)",
+  "desc": "Polymarket. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2026-12-26T04:58:33Z",
+  "clave": "polymarket:7987148",
+  "url": "https://polymarket.com/event/when-will-trump-sign-the-chip-export-bill",
+  "titulo": "When will Trump sign the chip export bill?: Not signed by January 8: 23% a 8% (−15 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-26T04:58:33Z",
+  "clave": "polymarket:7337253",
+  "url": "https://polymarket.com/event/will-iran-target-bahrain-byptptpt-20261124",
+  "titulo": "Will Iran target Bahrain by...?: December 31: 22% a 7% (−14 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
   "ts": "2026-12-25T22:33:51Z",
   "clave": "polymarket:5730983",
   "url": "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by",
@@ -1020,33 +1048,5 @@
   "url": "https://manifold.markets/morallawwithin/will-the-us-and-iran-be-at-war-on-j",
   "titulo": "Will the US and Iran be at war on January 1st, 2027?: 82% a 69% (−13 pp en 24 h)",
   "desc": "Manifold. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-22T22:49:27Z",
-  "clave": "manifold:A9Qtcgpsyl",
-  "url": "https://manifold.markets/realTomBayes/will-maduro-die-in-us-custody",
-  "titulo": "Will Maduro die in U.S. custody?: 57% a 44% (−13 pp en 24 h)",
-  "desc": "Manifold. Tema: Elecciones en América Latina."
- },
- {
-  "ts": "2026-12-22T13:39:29Z",
-  "clave": "polymarket:2054233",
-  "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
-  "titulo": "Presidencial francesa 2027: ¿quiénes serán candidatos?: François Hollande: 16% a 27% (+11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-22T13:39:29Z",
-  "clave": "polymarket:2734538",
-  "url": "https://polymarket.com/event/will-an-international-court-find-israel-or-its-leaders-guilty-of-genocide-by-december-31-2027-20260629142909679",
-  "titulo": "Will an international court find Israel or its leaders guilty of Genocide by December 31, 2027?: 17% a 11% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-22T13:39:29Z",
-  "clave": "polymarket:3365534",
-  "url": "https://polymarket.com/event/arkansas-governor-margin-of-victory-2026",
-  "titulo": "Arkansas Governor Election Margin of Victory: Republican 15-20%: 50% a 98% (+48 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
  }
 ]
