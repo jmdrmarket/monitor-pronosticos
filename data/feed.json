@@ -1,5 +1,96 @@
 [
  {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:5622453",
+  "url": "https://polymarket.com/event/french-presidential-election-first-round-2nd-place",
+  "titulo": "Presidencial francesa, primera vuelta: segundo puesto: Marine Le Pen: 11% a 6% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Europa."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:5637048",
+  "url": "https://polymarket.com/event/what-will-trumps-approval-rating-hit-by-june-30-2027",
+  "titulo": "What will Trump's approval rating hit by June 30, 2027?: ↓ 35%: 65% a 57% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:7703284",
+  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+  "titulo": "Next Russia-Ukraine senior diplomatic meeting by...?: January 15, 2027: 30% a 21% (−9 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:7814940",
+  "url": "https://polymarket.com/event/trump-declassifies-new-ufo-files-by-20261212",
+  "titulo": "Trump declassifies new UFO files by...?: January 8, 2027: 50% a 55% (+5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:5327983",
+  "url": "https://polymarket.com/event/will-russia-capture-oleksiievo-druzhkivka-byptptpt-20260706174556069",
+  "titulo": "¿Toma Rusia Oleksiievo-Druzhkivka antes del...?: 31 de marzo de 2027: 12% a 5% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:6017717",
+  "url": "https://polymarket.com/event/which-cities-will-russia-enter-by-june-30-2027",
+  "titulo": "Which cities will Russia enter by June 30, 2027?: Sloviansk: 15% a 9% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:7669610",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de enero de 2027?: 80% a 75% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "polymarket:7669611",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de marzo de 2027?: 62% a 57% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "kalshi:KXHOUSERACE-NC05-28-D",
+  "url": "https://kalshi.com/markets/kxhouserace",
+  "titulo": "NC-05 House winner? (2028): Democratic party: 24% a 16% (−9 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "kalshi:KXIMPEACHCABINET-28JAN01",
+  "url": "https://kalshi.com/markets/kximpeachcabinet",
+  "titulo": "Will a cabinet member be impeached?: Before Jan 1, 2028: 79% a 89% (+10 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "kalshi:KXTRUMPENDORSE28-28MAR01-JVAN",
+  "url": "https://kalshi.com/markets/kxtrumpendorse28",
+  "titulo": "Who will Donald Trump endorse in the 2028 presidential election?: J.D. Vance: 36% a 27% (−8 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "kalshi:KXTRUMPENDORSE28-28MAR01-MRUB",
+  "url": "https://kalshi.com/markets/kxtrumpendorse28",
+  "titulo": "Who will Donald Trump endorse in the 2028 presidential election?: Marco Rubio: 20% a 32% (+12 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2026-12-30T13:48:53Z",
+  "clave": "kalshi:KX2028RRUN-28-PHEG",
+  "url": "https://kalshi.com/markets/kx2028rrun",
+  "titulo": "Who will run for the 2028 Republican presidential nomination?: Pete Hegseth: 20% a 12% (−8 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
   "ts": "2026-12-30T05:26:00Z",
   "clave": "polymarket:666582",
   "url": "https://polymarket.com/event/how-many-people-will-trump-deport-in-2026-823",
@@ -957,96 +1048,5 @@
   "url": "https://polymarket.com/event/newsoms-democratic-nomination-odds-hit-by-december-31",
   "titulo": "Newsom's Democratic nomination odds hit __ by December 31?: ↓ 10%: 3% a 8% (+5 pp en 24 h)",
   "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:6992354",
-  "url": "https://polymarket.com/event/where-will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place",
-  "titulo": "Where will the next Russia-Ukraine senior diplomatic meeting take place?: UAE: 50% a 66% (+17 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7003381",
-  "url": "https://polymarket.com/event/finland-parliamentary-election-winner",
-  "titulo": "Finland Parliamentary Election Winner: Social Democratic Party: 86% a 77% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7029709",
-  "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2028",
-  "titulo": "Who will leave Trump Administration before 2028?: Robert F. Kennedy Jr.: 35% a 40% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7299750",
-  "url": "https://polymarket.com/event/another-iranian-diplomat-expelled-by",
-  "titulo": "Another Iranian diplomat expelled by...?: December 31, 2026: 90% a 82% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7403864",
-  "url": "https://polymarket.com/event/russian-missile-or-drone-impact-in-an-eu-country-byptptpt",
-  "titulo": "Russian missile or drone impact in an EU country by...?: December 31, 2026: 26% a 16% (−11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7872212",
-  "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-by-20261216",
-  "titulo": "Russia x Ukraine prisoner exchange by...?: December 31, 2026: 46% a 57% (+11 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:5327983",
-  "url": "https://polymarket.com/event/will-russia-capture-oleksiievo-druzhkivka-byptptpt-20260706174556069",
-  "titulo": "¿Toma Rusia Oleksiievo-Druzhkivka antes del...?: 31 de marzo de 2027: 24% a 16% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:6017720",
-  "url": "https://polymarket.com/event/which-cities-will-russia-enter-by-june-30-2027",
-  "titulo": "Which cities will Russia enter by June 30, 2027?: Kramatorsk: 20% a 12% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7404277",
-  "url": "https://polymarket.com/event/will-hezbollah-target-israel-byptptpt-20261126",
-  "titulo": "Will Hezbollah target Israel by...?: December 31: 44% a 15% (−29 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "polymarket:7669610",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de enero de 2027?: 73% a 80% (+8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "kalshi:KXDECLAREPRESFIRSTD-28NOV07-ABES",
-  "url": "https://kalshi.com/markets/kxdeclarepresfirstd",
-  "titulo": "Who will be the first Democrat listed to announce a presidential run?: Andy Beshear: 48% a 55% (+7 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "manifold:eEISnKDDU8x9b5k108sK",
-  "url": "https://manifold.markets/AmmonLam/will-vladimir-putin-be-president-of-ac7cfc0b58ed",
-  "titulo": "Will Vladimir Putin be President of Russia at the end of 2027?: 82% a 90% (+8 pp en 24 h)",
-  "desc": "Manifold. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-27T21:56:59Z",
-  "clave": "manifold:pUncsZnp2u",
-  "url": "https://manifold.markets/morallawwithin/will-the-us-and-iran-be-at-war-on-j",
-  "titulo": "Will the US and Iran be at war on January 1st, 2027?: 88% a 94% (+6 pp en 24 h)",
-  "desc": "Manifold. Tema: Medio Oriente."
  }
 ]
