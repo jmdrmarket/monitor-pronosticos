@@ -1,5 +1,313 @@
 [
  {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:6421100",
+  "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025",
+  "titulo": "¿Sale algún país de la OTAN antes del 31 de diciembre de 2027?: 11% a 5% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Europa."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7849900",
+  "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
+  "titulo": "Will Trump be impeached by...?: March 31, 2027: 19% a 26% (+6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:5234653",
+  "url": "https://polymarket.com/event/will-russia-capture-all-of-kostyantynivka-by",
+  "titulo": "¿Toma Rusia toda Kostiantinivka antes del 30 de junio de 2027?: 32% a 24% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:1399396",
+  "url": "https://polymarket.com/event/2026-midterms-house-turnout",
+  "titulo": "2026 Midterms: House Turnout: 115-120m: 94% a 73% (−21 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:2737233",
+  "url": "https://polymarket.com/event/iran-leadership-change-by",
+  "titulo": "¿Cambio de liderazgo en Irán antes del 30 de junio de 2027?: 27% a 80% (+52 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7390030",
+  "url": "https://polymarket.com/event/iran-leadership-change-by",
+  "titulo": "¿Cambio de liderazgo en Irán antes del 31 de diciembre de 2027?: 37% a 78% (+42 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7390031",
+  "url": "https://polymarket.com/event/iran-leadership-change-by",
+  "titulo": "¿Cambio de liderazgo en Irán antes del 31 de marzo de 2027?: 18% a 78% (+60 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8114514",
+  "url": "https://polymarket.com/event/iran-leadership-change-by",
+  "titulo": "¿Cambio de liderazgo en Irán antes del 31 de enero de 2027?: 9% a 69% (+61 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8114513",
+  "url": "https://polymarket.com/event/iran-leadership-change-by",
+  "titulo": "¿Cambio de liderazgo en Irán antes del 28 de febrero de 2027?: 14% a 76% (+62 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7155752",
+  "url": "https://polymarket.com/event/us-obtains-iranian-enriched-uranium-by",
+  "titulo": "¿Obtiene EE. UU. el uranio enriquecido iraní antes del 31 de diciembre de 2027?: 28% a 16% (−13 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7397825",
+  "url": "https://polymarket.com/event/houthis-enter-aden-byptptpt",
+  "titulo": "Houthis enter Aden by...?: February 28, 2027: 14% a 8% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7397824",
+  "url": "https://polymarket.com/event/houthis-enter-aden-byptptpt",
+  "titulo": "Houthis enter Aden by...?: March 31, 2027: 22% a 17% (−5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7658218",
+  "url": "https://polymarket.com/event/israeli-airspace-closed-by",
+  "titulo": "¿Cierre del espacio aéreo israelí, sin contar los cierres por feriados, antes del 31 de marzo de 2027?: 38% a 98% (+59 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7658219",
+  "url": "https://polymarket.com/event/israeli-airspace-closed-by",
+  "titulo": "¿Cierre del espacio aéreo israelí, sin contar los cierres por feriados, antes del 31 de diciembre de 2027?: 66% a 99% (+33 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:5194534",
+  "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-june-30-2027",
+  "titulo": "Will the Iranian regime fall by June 30, 2027?: 10% a 17% (+7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7398143",
+  "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle",
+  "titulo": "¿Toman los hutíes el castillo de Taiz antes del...?: 31 de enero de 2027: 61% a 53% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7703284",
+  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+  "titulo": "Next Russia-Ukraine senior diplomatic meeting by...?: January 15, 2027: 32% a 12% (−19 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:6992354",
+  "url": "https://polymarket.com/event/where-will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place",
+  "titulo": "Where will the next Russia-Ukraine senior diplomatic meeting take place?: UAE: 78% a 86% (+8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7643368",
+  "url": "https://polymarket.com/event/lebanon-declares-state-of-emergency-by",
+  "titulo": "Lebanon declares state of emergency by...?: January 31, 2027: 11% a 4% (−7 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7680245",
+  "url": "https://polymarket.com/event/2028-nevada-senate-election-winner",
+  "titulo": "2028 Nevada Senate Election Winner: Republican: 30% a 24% (−6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7681799",
+  "url": "https://polymarket.com/event/2028-indiana-governor-election-winner",
+  "titulo": "2028 Indiana Governor Election Winner: Democrat: 29% a 21% (−8 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7795588",
+  "url": "https://polymarket.com/event/republican-senate-seats-after-the-2028-election",
+  "titulo": "Republican Senate seats after the 2028 election?: ≤39: 22% a 28% (+5 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8101794",
+  "url": "https://polymarket.com/event/congress-passes-cuba-war-powers-resolution-by",
+  "titulo": "Congress Passes Cuba War Powers Resolution by...?: January 31, 2027: 70% a 76% (+6 pp en 24 h)",
+  "desc": "Polymarket. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:5605528",
+  "url": "https://polymarket.com/event/will-russia-capture-orikhiv-by",
+  "titulo": "¿Toma Rusia Orijiv antes del 30 de junio de 2027?: 32% a 21% (−11 pp en 24 h)",
+  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7404245",
+  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
+  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 31 de enero de 2027?: 32% a 99% (+67 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7404247",
+  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
+  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 28 de febrero de 2027?: 38% a 99% (+61 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7404249",
+  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
+  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 31 de marzo de 2027?: 42% a 98% (+56 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7404251",
+  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
+  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 30 de junio de 2027?: 56% a 99% (+43 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7669612",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de diciembre de 2027?: 30% a 0% (−29 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:7675497",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 30 de septiembre de 2027?: 30% a 0% (−30 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8113829",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 15 de enero de 2027?: 57% a 0% (−57 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8113831",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 5 de enero de 2027?: 66% a 0% (−66 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8139995",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 4 de enero de 2027?: 70% a 0% (−70 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8139996",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 12 de enero de 2027?: 62% a 0% (−61 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8139997",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 2 de enero de 2027?: 75% a 0% (−75 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "polymarket:8139998",
+  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 10 de enero de 2027?: 61% a 0% (−61 pp en 24 h)",
+  "desc": "Polymarket. Tema: Medio Oriente."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXTAIWANLVL4-28JAN01",
+  "url": "https://kalshi.com/markets/kxtaiwanlvl4",
+  "titulo": "¿Emitirá EE. UU. una alerta de viaje de nivel 4 («no viajar») para Taiwán?: Antes del 1 de enero de 2028: 30% a 24% (−5 pp en 24 h)",
+  "desc": "Kalshi. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXTAIWANLVL4-29JAN01",
+  "url": "https://kalshi.com/markets/kxtaiwanlvl4",
+  "titulo": "¿Emitirá EE. UU. una alerta de viaje de nivel 4 («no viajar») para Taiwán?: Antes del 1 de enero de 2029: 51% a 38% (−12 pp en 24 h)",
+  "desc": "Kalshi. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXTAIWANLVL4-30JAN01",
+  "url": "https://kalshi.com/markets/kxtaiwanlvl4",
+  "titulo": "¿Emitirá EE. UU. una alerta de viaje de nivel 4 («no viajar») para Taiwán?: Antes del 1 de enero de 2030: 55% a 48% (−7 pp en 24 h)",
+  "desc": "Kalshi. Tema: China y Taiwán."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXSCOTUSRESIGN-29-SS",
+  "url": "https://kalshi.com/markets/kxscotusresign",
+  "titulo": "Which Supreme Court justices will resign during Trump's term?: Sonia Sotomayor: 34% a 27% (−7 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXIMPEACHCABINET-27JUL01",
+  "url": "https://kalshi.com/markets/kximpeachcabinet",
+  "titulo": "Will a cabinet member be impeached?: Before Jul 1, 2027: 82% a 55% (−26 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXTRUMPENDORSE28-28MAR01-NOONE",
+  "url": "https://kalshi.com/markets/kxtrumpendorse28",
+  "titulo": "Who will Donald Trump endorse in the 2028 presidential election?: No one: 11% a 20% (+8 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "kalshi:KXTRUMPDEALCOUNTRIES-28-CUB",
+  "url": "https://kalshi.com/markets/kxtrumpdealcountries",
+  "titulo": "Which countries will Trump announce new trade deals with?: Cuba: 10% a 32% (+22 pp en 24 h)",
+  "desc": "Kalshi. Tema: Estados Unidos."
+ },
+ {
+  "ts": "2027-01-01T23:21:01Z",
+  "clave": "manifold:u5gs9sl60R",
+  "url": "https://manifold.markets/shplogo/will-a-democrat-win-the-2028-presid-Ry6NpAdLIl",
+  "titulo": "Will a Democrat win the 2028 Presidential Election?: 69% a 63% (−6 pp en 24 h)",
+  "desc": "Manifold. Tema: Estados Unidos."
+ },
+ {
   "ts": "2027-01-01T14:39:46Z",
   "clave": "polymarket:5324613",
   "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
@@ -739,314 +1047,6 @@
   "clave": "kalshi:KXUNAMBNOM-28-MLAW",
   "url": "https://kalshi.com/markets/kxunambnom",
   "titulo": "Who will Trump nominate as U.S. Ambassador to the United Nations?: Mike Lawler: 47% a 52% (+6 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-31T05:28:04Z",
-  "clave": "manifold:ZmcUoscCf4evhGoqhK0l",
-  "url": "https://manifold.markets/itsTomekK/will-javier-milei-be-reelected-for",
-  "titulo": "¿Será Javier Milei reelegido para un segundo mandato?: 48% a 54% (+6 pp en 24 h)",
-  "desc": "Manifold. Tema: Elecciones en América Latina."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7390031",
-  "url": "https://polymarket.com/event/iran-leadership-change-by",
-  "titulo": "¿Cambio de liderazgo en Irán antes del 31 de marzo de 2027?: 8% a 17% (+8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:2054228",
-  "url": "https://polymarket.com/event/2027-french-presidential-election-who-will-be-on-the-ballot",
-  "titulo": "Presidencial francesa 2027: ¿quiénes serán candidatos?: Xavier Bertrand: 14% a 21% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:2325445",
-  "url": "https://polymarket.com/event/mexico-legislative-election-2nd-place",
-  "titulo": "Elecciones legislativas en México: ¿quién sale segundo?: PAN: 56% a 70% (+14 pp en 24 h)",
-  "desc": "Polymarket. Tema: Elecciones en América Latina."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:2325448",
-  "url": "https://polymarket.com/event/mexico-legislative-election-2nd-place",
-  "titulo": "Elecciones legislativas en México: ¿quién sale segundo?: PVEM: 33% a 12% (−22 pp en 24 h)",
-  "desc": "Polymarket. Tema: Elecciones en América Latina."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:3365534",
-  "url": "https://polymarket.com/event/arkansas-governor-margin-of-victory-2026",
-  "titulo": "Arkansas Governor Election Margin of Victory: Republican 15-20%: 99% a 50% (−49 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7658217",
-  "url": "https://polymarket.com/event/israeli-airspace-closed-by",
-  "titulo": "¿Cierre del espacio aéreo israelí, sin contar los cierres por feriados, antes del 31 de enero de 2027?: 14% a 26% (+12 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7395037",
-  "url": "https://polymarket.com/event/next-us-iran-senior-diplomatic-meeting-byptptpt",
-  "titulo": "¿Próxima reunión diplomática de alto nivel entre EE. UU. e Irán antes del 28 de febrero de 2027?: 21% a 28% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7398142",
-  "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle",
-  "titulo": "¿Toman los hutíes el castillo de Taiz antes del...?: 31 de marzo de 2027: 79% a 71% (−7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:6759847",
-  "url": "https://polymarket.com/event/democratic-2028-presidential-odds-hit-by-march-31",
-  "titulo": "Democratic 2028 presidential odds hit __ by March 31?: ↑ 70%: 62% a 79% (+17 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:6946449",
-  "url": "https://polymarket.com/event/trump-meets-with-kim-jong-un-by",
-  "titulo": "Trump meets with Kim Jong Un by...?: June 30, 2027: 26% a 22% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:6992295",
-  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
-  "titulo": "Next Russia-Ukraine senior diplomatic meeting by...?: December 31, 2026: 10% a 2% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7703285",
-  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
-  "titulo": "Next Russia-Ukraine senior diplomatic meeting by...?: January 31, 2027: 55% a 73% (+18 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:6992354",
-  "url": "https://polymarket.com/event/where-will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place",
-  "titulo": "Where will the next Russia-Ukraine senior diplomatic meeting take place?: UAE: 61% a 86% (+26 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7029709",
-  "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2028",
-  "titulo": "Who will leave Trump Administration before 2028?: Robert F. Kennedy Jr.: 40% a 34% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7153864",
-  "url": "https://polymarket.com/event/who-will-a-senate-committee-vote-to-subpoena-before-2028",
-  "titulo": "Who will a Senate committee vote to subpoena before 2028?: Jensen Huang: 48% a 55% (+6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7183273",
-  "url": "https://polymarket.com/event/eu-country-blames-russia-for-new-sabotage-attack-byptptpt-20261119",
-  "titulo": "EU country blames Russia for new sabotage attack by...?: December 31, 2026: 25% a 35% (+10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7503885",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: January 15, 2027: 62% a 46% (−15 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7745901",
-  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-  "titulo": "US-Iran effective ceasefire continues through...?: January 8, 2027: 78% a 60% (−18 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7892402",
-  "url": "https://polymarket.com/event/serbia-blames-arms-factory-explosion-on-russia-byptptpt",
-  "titulo": "Serbia blames Russia for arms factory explosion by June 30, 2027?: 27% a 22% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7370256",
-  "url": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
-  "titulo": "¿Acuerdo entre EE. UU. e Irán sobre Ormuz antes del...?: 31 de marzo de 2027: 14% a 20% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7299933",
-  "url": "https://polymarket.com/event/will-russia-re-enter-dobropillia-by",
-  "titulo": "Will Russia re-enter Dobropillia by...?: December 31, 2026: 14% a 3% (−10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7403843",
-  "url": "https://polymarket.com/event/will-iran-target-iraq-byptptpt-20261127",
-  "titulo": "Will Iran target Iraq by...?: December 31: 32% a 18% (−14 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7404245",
-  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
-  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 31 de enero de 2027?: 12% a 22% (+10 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7404247",
-  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
-  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 28 de febrero de 2027?: 22% a 29% (+7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7404249",
-  "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20261127",
-  "titulo": "¿Cierra Irán todo su espacio aéreo antes del 31 de marzo de 2027?: 26% a 34% (+9 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7404274",
-  "url": "https://polymarket.com/event/will-iran-target-the-united-arab-emirates-byptptpt-20261127",
-  "titulo": "Will Iran target the United Arab Emirates by...?: December 31, 2026: 2% a 7% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7669612",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de diciembre de 2027?: 31% a 26% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7675497",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 30 de septiembre de 2027?: 40% a 26% (−14 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:7675499",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 28 de febrero de 2027?: 70% a 56% (−14 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "polymarket:8113832",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 8 de enero de 2027?: 90% a 70% (−20 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "kalshi:KXDECLAREPRESFIRSTD-28NOV07-ABES",
-  "url": "https://kalshi.com/markets/kxdeclarepresfirstd",
-  "titulo": "Who will be the first Democrat listed to announce a presidential run?: Andy Beshear: 60% a 72% (+12 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "kalshi:KXSENATENOM-COD-28-MBEN",
-  "url": "https://kalshi.com/markets/kxsenatenom",
-  "titulo": "Colorado Democratic Senate nominee? (2028): Michael Bennet: 11% a 6% (−5 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T23:43:28Z",
-  "clave": "kalshi:KXTRUMPDEALCOUNTRIES-28-CUB",
-  "url": "https://kalshi.com/markets/kxtrumpdealcountries",
-  "titulo": "Which countries will Trump announce new trade deals with?: Cuba: 20% a 8% (−12 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:5622453",
-  "url": "https://polymarket.com/event/french-presidential-election-first-round-2nd-place",
-  "titulo": "Presidencial francesa, primera vuelta: segundo puesto: Marine Le Pen: 11% a 6% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Europa."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:5637048",
-  "url": "https://polymarket.com/event/what-will-trumps-approval-rating-hit-by-june-30-2027",
-  "titulo": "What will Trump's approval rating hit by June 30, 2027?: ↓ 35%: 65% a 57% (−8 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:7703284",
-  "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
-  "titulo": "Next Russia-Ukraine senior diplomatic meeting by...?: January 15, 2027: 30% a 21% (−9 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:7814940",
-  "url": "https://polymarket.com/event/trump-declassifies-new-ufo-files-by-20261212",
-  "titulo": "Trump declassifies new UFO files by...?: January 8, 2027: 50% a 55% (+5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:5327983",
-  "url": "https://polymarket.com/event/will-russia-capture-oleksiievo-druzhkivka-byptptpt-20260706174556069",
-  "titulo": "¿Toma Rusia Oleksiievo-Druzhkivka antes del...?: 31 de marzo de 2027: 12% a 5% (−7 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:6017717",
-  "url": "https://polymarket.com/event/which-cities-will-russia-enter-by-june-30-2027",
-  "titulo": "Which cities will Russia enter by June 30, 2027?: Sloviansk: 15% a 9% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Guerra Rusia–Ucrania."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:7669610",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de enero de 2027?: 80% a 75% (−6 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "polymarket:7669611",
-  "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-  "titulo": "¿Sigue vigente el alto el fuego entre Israel e Irán hasta el 31 de marzo de 2027?: 62% a 57% (−5 pp en 24 h)",
-  "desc": "Polymarket. Tema: Medio Oriente."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "kalshi:KXHOUSERACE-NC05-28-D",
-  "url": "https://kalshi.com/markets/kxhouserace",
-  "titulo": "NC-05 House winner? (2028): Democratic party: 24% a 16% (−9 pp en 24 h)",
-  "desc": "Kalshi. Tema: Estados Unidos."
- },
- {
-  "ts": "2026-12-30T13:48:53Z",
-  "clave": "kalshi:KXIMPEACHCABINET-28JAN01",
-  "url": "https://kalshi.com/markets/kximpeachcabinet",
-  "titulo": "Will a cabinet member be impeached?: Before Jan 1, 2028: 79% a 89% (+10 pp en 24 h)",
   "desc": "Kalshi. Tema: Estados Unidos."
  }
 ]
